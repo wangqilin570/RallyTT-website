@@ -30,7 +30,7 @@ window.RALLYTT_CONTENT = {
     {
       "id": "paper",
       "label": "Paper",
-      "url": "files/paper.pdf"
+      "url": "https://arxiv.org/abs/2612.14158"
     },
     {
       "id": "supplementary",
